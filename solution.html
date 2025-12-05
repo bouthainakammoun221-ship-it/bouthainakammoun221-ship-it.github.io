@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Annuaire des Professionnels - PsyCare</title>
+    <link rel="stylesheet" href="styleSolution.css">
+</head>
+<body>
+ <header>
+        <div class="container header-content">
+            <div class="logo">
+                <span>PsyCare</span>
+            </div>
+            <nav>
+                <ul>
+                   <li><a href="index.html">Accueil</a></li>
+                    <li><a href="test1.html">Test de Dépistage</a></li>
+                    <li><a href="education.html">Éducation</a></li>
+                    <li><a href="ressources.html">Ressources</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="hero" id="solution-hero">
+                <h1>Annuaire des Professionnels</h1>
+                <p>Trouvez le professionnel adapté à vos besoins.</p>
+            </div>
+
+            <div class="card">
+                <h3>Filtres de Recherche</h3>
+                <div class="filters-grid">
+                    <div class="filter-group">
+                        <label for="specialty">Spécialité</label>
+                        <select id="specialty">
+                            <option value="">Toutes les spécialités</option>
+                            <option value="therapist">Thérapeute</option>
+                            <option value="psychologist">Psychologue</option>
+                            <option value="psychotherapist">Psychothérapeute</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="location">Localisation</label>
+                        <input type="text" id="location" placeholder="Ville ou code postal">
+                    </div>
+                    <div class="filter-group">
+                        <label for="insurance">Assurance</label>
+                        <select id="insurance">
+                            <option value="">Toutes les assurances</option>
+                            <option value="public">Assurance publique</option>
+                            <option value="private">Assurance privée</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="language">Langue</label>
+                        <select id="language">
+                            <option value="">Toutes les langues</option>
+                            <option value="french">Français</option>
+                            <option value="english">Anglais</option>
+                            <option value="spanish">Espagnol</option>
+                        </select>
+                    </div>
+                </div>
+                <button class="btn apply-filters">
+                    <i class="fas fa-filter"></i> Appliquer les Filtres
+                </button>
+            </div>
+
+            <div class="professionals-list">
+                <div class="professional-card detailed">
+                    <div class="professional-header">
+                        <h3>Dr.Mohamed Rami cheikhrouhou</h3>
+                        <span class="specialty-badge therapist">Thérapeute</span>
+                    </div>
+                    <div class="professional-body">
+                        <div class="professional-info">
+                            <div class="info-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Beb jebli,Sfax 3027</span>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-euro-sign"></i>
+                                <span>80DT/séance</span>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-clock"></i>
+                                <span>Lun-Ven: 9h-19h</span>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-globe"></i>
+                                <span>+216 74 419 822</span>
+                            </div>
+                        </div>
+                        <p class="professional-bio">Spécialisée en thérapie cognitive-comportementale avec 8 ans d'expérience. Accompagnement pour l'anxiété, le stress et les difficultés relationnelles.</p>
+                        <div class="professional-actions">
+                            <button class="btn btn-secondary">
+                                <i class="fas fa-calendar"></i> Prendre RDV
+                            </button>
+                            <button class="btn">
+                                <i class="fas fa-info-circle"></i> Plus d'infos
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="professional-card detailed">
+                    <div class="professional-header">
+                        <h3>Dr.Saloua Khlif </h3>
+                        <span class="specialty-badge psychologist">Psychologue</span>
+                    </div>
+                    <div class="professional-body">
+                        <div class="professional-info">
+                            <div class="info-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Sfax</span>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-euro-sign"></i>
+                                <span>70DT/séance</span>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-clock"></i>
+                                <span>Mar-Sam: 10h-18h</span>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-globe"></i>
+                                <span>+216 95 344 592</span>
+                            </div>
+                        </div>
+                        <p class="professional-bio">Docteur en psychologie clinique spécialisé dans les troubles de l'humeur et les thérapies intégratives. Plus de 12 ans d'expérience.</p>
+                        <div class="professional-actions">
+                            <button class="btn btn-secondary">
+                                <i class="fas fa-calendar"></i> Prendre RDV
+                            </button>
+                            <button class="btn">
+                                <i class="fas fa-info-circle"></i> Plus d'infos
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="professional-card detailed">
+                    <div class="professional-header">
+                        <h3>Dr. Adel Halouani</h3>
+                        <span class="specialty-badge psychotherapist">Psychothérapeute</span>
+                    </div>
+                    <div class="professional-body">
+                        <div class="professional-info">
+                            <div class="info-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Sfax,Avenue la liberte</span>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-euro-sign"></i>
+                                <span>70DT/séance</span>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-clock"></i>
+                                <span>Lun-Jeu: 8h-20h</span>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-globe"></i>
+                                <span>+216 74 407 221</span>
+                            </div>
+                        </div>
+                        <p class="professional-bio">Psychothérapeute analytique avec une approche centrée sur les schémas relationnels et les traumatismes de l'enfance.</p>
+                        <div class="professional-actions">
+                            <button class="btn btn-secondary">
+                                <i class="fas fa-calendar"></i> Prendre RDV
+                            </button>
+                            <button class="btn">
+                                <i class="fas fa-info-circle"></i> Plus d'infos
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>PsyCare</h3>
+                    <p>Votre compagnon de santé mentale pour trouver le bon professionnel et prendre soin de votre bien-être psychologique.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Liens Rapides</h3>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="test1.html">Test de Dépistage</a></li>
+                        <li><a href="education.html">Éducation</a></li>
+                        <li><a href="ressources.html">Ressources</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i> contact@psycare.tn</li>
+                        <li><i class="fas fa-phone"></i> +216 52004221</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Sfax, Tunisie</li>
+                    </ul>
+                </div>
+            </div>
+          <div class="copyright">
+                <p>&copy; 2025 PsyCare. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

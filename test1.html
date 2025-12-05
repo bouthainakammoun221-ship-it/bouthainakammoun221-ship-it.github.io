@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PsyCare - Test de Dépistage</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="test-page">
+ <header>
+        <div class="container header-content">
+            <div class="logo">
+                <span>PsyCare</span>
+            </div>
+            <nav>
+                <ul>
+                   <li><a href="index.html">Accueil</a></li>
+                    <li><a href="test1.html">Test de Dépistage</a></li>
+                    <li><a href="education.html">Éducation</a></li>
+                    <li><a href="ressources.html">Ressources</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="hero">
+                <h1>Test de Dépistage Initial</h1>
+                <p>Ce questionnaire vous aidera à évaluer votre état mental actuel. Répondez honnêtement pour obtenir les meilleurs résultats.</p>
+            </div>
+
+            <div class="progress-text">Question 1 sur 5</div>
+            <div class="progress-container1">
+                <div class="progress-bar" style="width: 20%"></div>
+            </div>
+
+            <div class="quiz-container">
+                <div class="card">
+                    <form action="test2.html" method="get">
+                        <div id="question-container">
+                            <div class="question">
+                                <h3>Question 1/5: Au cours des deux dernières semaines, à quelle fréquence vous êtes-vous senti(e) triste, déprimé(e) ou désespéré(e)?</h3>
+                                <div class="options">
+                                    <div class="option">
+                                        <input type="radio" id="q1-option1" name="question1" value="0" required>
+                                        <label for="q1-option1">Jamais</label>
+                                    </div>
+                                    <div class="option">
+                                        <input type="radio" id="q1-option2" name="question1" value="1" required>
+                                        <label for="q1-option2">Quelques jours</label>
+                                    </div>
+                                    <div class="option">
+                                        <input type="radio" id="q1-option3" name="question1" value="2" required>
+                                        <label for="q1-option3">Plus de la moitié des jours</label>
+                                    </div>
+                                    <div class="option">
+                                        <input type="radio" id="q1-option4" name="question1" value="3" required>
+                                        <label for="q1-option4">Presque tous les jours</label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    <div class="quiz-navigation">
+                        <button class="btn btn-secondary" id="prev-btn" disabled>Précédent</button>
+                         <button type="submit" class="btn">Suivant</button>
+                    </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>PsyCare</h3>
+                    <p>Votre compagnon de santé mentale pour trouver le bon professionnel et prendre soin de votre bien-être psychologique.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Liens Rapides</h3>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="test1.html">Test de Dépistage</a></li>
+                        <li><a href="education.html">Éducation</a></li>
+                        <li><a href="ressources.html">Ressources</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i> contact@psycare.fr</li>
+                        <li><i class="fas fa-phone"></i> +216 52004221</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Sfax,Tunis</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 PsyCare. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
